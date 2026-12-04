@@ -81,3 +81,8 @@ Default values (from `etc/config.xml`):
 4. Update a product/order to trigger webhook publishing.
 5. Check your receiver endpoint and `var/log/beehexa_webhook.log`.
 
+
+## More from Beehexa
+
+Part of Beehexa's open-source work:
+[Webhook module for Magento 2 on beehexa.com](https://www.beehexa.com/resources/open-source/magento2-webhook/)
