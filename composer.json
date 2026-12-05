@@ -23,10 +23,7 @@
         "beehexa/webhook-php": "*",
         "beehexacorp/magento-base": "~v2.0"
     },
-    "license": [
-        "OSL-3.0",
-        "AFL-3.0"
-    ],
+    "license": "MIT",
     "authors": [
         {
             "name": "Beehexa",
