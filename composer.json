@@ -2,6 +2,7 @@
     "name": "beehexacorp/module-webhook",
     "version": "24.0.2",
     "description": "Beehexa webhook module.",
+    "homepage": "https://www.beehexa.com/resources/open-source/magento2-webhook/",
     "type": "magento2-module",
     "require": {
         "php": "~7.0 || ~8.0 || ~8.1",
@@ -21,6 +22,9 @@
             "role": "Magento 2 plugin contributor"
         }
     ],
+    "support": {
+        "docs": "https://www.beehexa.com/resources/open-source/magento2-webhook/"
+    },
     "autoload": {
         "files": [
             "registration.php"
