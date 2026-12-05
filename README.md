@@ -1,4 +1,4 @@
-# Beehexa Webhook Module (`beehexacorp/module-webhook`)
+# Beehexa Webhook Module (`beehexa/module-webhook`)
 
 ## What is this module used for?
 
@@ -28,7 +28,7 @@ The module prevents duplicate publishing in the same request flow using `Webhook
 ### 1) Install via Composer (recommended)
 
 ```bash
-composer require beehexacorp/module-webhook
+composer require beehexa/module-webhook
 php bin/magento module:enable Beehexa_Webhook
 php bin/magento setup:upgrade
 php bin/magento cache:flush
@@ -39,7 +39,7 @@ php bin/magento cache:flush
 This module requires:
 
 - `beehexa/webhook-php`
-- `beehexacorp/magento-base`
+- `beehexa/magento-base`
 - `magento/framework >= 102`
 
 If you install from Packagist using Composer, dependencies are resolved automatically.
