@@ -50,7 +50,7 @@
     <!-- Order Entity -->
 
     <!-- Invoice Entity -->
-    <event name="invoice_save_commit_after">
+    <event name="sales_order_invoice_save_commit_after">
         <observer name="beehexa_webhook_invoice_save_commit_after" instance="ObserverInvoiceEntityUpdate"/>
     </event>
     <!-- Invoice Entity -->
