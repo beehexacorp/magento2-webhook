@@ -1,5 +1,5 @@
 {
-    "name": "beehexacorp/module-webhook",
+    "name": "beehexa/module-webhook",
     "version": "24.0.2",
     "description": "Beehexa webhook module.",
     "type": "magento2-module",
@@ -7,7 +7,7 @@
         "php": "~7.0 || ~8.0 || ~8.1",
         "magento/framework": ">=102",
         "beehexa/webhook-php": "*",
-        "beehexacorp/magento-base": "~v2.0"
+        "beehexa/magento-base": "~v2.0"
     },
     "license": [
         "OSL-3.0",
