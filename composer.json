@@ -1,5 +1,5 @@
 {
-    "name": "beehexacorp/module-webhook",
+    "name": "beehexa/module-webhook",
     "version": "24.0.3",
     "description": "Magento 2 module that pushes product, category, customer, order and invoice events to any webhook endpoint (HexaSync, Slack or your own). Signed, duplicate-safe payloads.",
     "homepage": "https://www.beehexa.com/resources/open-source/magento2-webhook/",
@@ -21,7 +21,7 @@
         "php": "~7.0 || ~8.0 || ~8.1",
         "magento/framework": ">=102",
         "beehexa/webhook-php": "*",
-        "beehexacorp/magento-base": "~v2.0"
+        "beehexa/magento-base": "~v2.0"
     },
     "license": "MIT",
     "authors": [

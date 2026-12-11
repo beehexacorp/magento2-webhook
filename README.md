@@ -1,8 +1,8 @@
 # Beehexa Webhook — Magento 2 module
 
-[![Latest Stable Version](https://img.shields.io/packagist/v/beehexacorp/module-webhook.svg)](https://packagist.org/packages/beehexacorp/module-webhook)
-[![Total Downloads](https://img.shields.io/packagist/dt/beehexacorp/module-webhook.svg)](https://packagist.org/packages/beehexacorp/module-webhook)
-[![PHP Version](https://img.shields.io/packagist/php-v/beehexacorp/module-webhook.svg)](https://packagist.org/packages/beehexacorp/module-webhook)
+[![Latest Stable Version](https://img.shields.io/packagist/v/beehexa/module-webhook.svg)](https://packagist.org/packages/beehexa/module-webhook)
+[![Total Downloads](https://img.shields.io/packagist/dt/beehexa/module-webhook.svg)](https://packagist.org/packages/beehexa/module-webhook)
+[![PHP Version](https://img.shields.io/packagist/php-v/beehexa/module-webhook.svg)](https://packagist.org/packages/beehexa/module-webhook)
 [![License](https://img.shields.io/github/license/beehexacorp/magento2-webhook.svg)](LICENSE)
 
 Push Magento 2 product, category, customer and order events to **any** webhook endpoint:
@@ -19,18 +19,18 @@ HexaSync account required.
 |---|---|
 | Magento | 2.3 / 2.4 (`magento/framework >= 102`) |
 | PHP | 7.2 or later, 7.x or 8.x (`composer.json`: `~7.0 \|\| ~8.0 \|\| ~8.1`; `beehexa/webhook-php` needs 7.2+) |
-| Depends on | [`beehexa/webhook-php`](https://packagist.org/packages/beehexa/webhook-php), [`beehexacorp/magento-base`](https://packagist.org/packages/beehexacorp/magento-base) (installed automatically) |
+| Depends on | [`beehexa/webhook-php`](https://packagist.org/packages/beehexa/webhook-php), [`beehexa/magento-base`](https://packagist.org/packages/beehexa/magento-base) (installed automatically) |
 
 ## Installation
 
 ```bash
-composer require beehexacorp/module-webhook
+composer require beehexa/module-webhook
 php bin/magento module:enable Beehexa_Webhook
 php bin/magento setup:upgrade
 php bin/magento cache:flush
 ```
 
-Installing from Packagist resolves `beehexa/webhook-php` and `beehexacorp/magento-base` automatically.
+Installing from Packagist resolves `beehexa/webhook-php` and `beehexa/magento-base` automatically.
 
 ## Configuration
 
@@ -84,10 +84,10 @@ JSON request body keyed with the token. Recompute it on your receiver to check t
 
 | Module | Purpose |
 |---|---|
-| [beehexacorp/magento-base](https://github.com/beehexacorp/magento-base) | Shared foundation (required) |
+| [beehexa/magento-base](https://github.com/beehexacorp/magento-base) | Shared foundation (required) |
 | [beehexa/webhook-php](https://github.com/beehexacorp/webhook-php) | PHP library that sends the webhook requests (required) |
-| [beehexacorp/module-hexasync](https://github.com/beehexacorp/magento-hexasync) | Connect Magento 2 to the HexaSync platform |
-| [beehexacorp/module-hexasync-metrics](https://github.com/beehexacorp/module-hexasync-metrics) | HexaSync health dashboard and reports |
+| [beehexa/module-hexasync](https://github.com/beehexacorp/magento-hexasync) | Connect Magento 2 to the HexaSync platform |
+| [beehexa/module-hexasync-metrics](https://github.com/beehexacorp/module-hexasync-metrics) | HexaSync health dashboard and reports |
 
 Part of [Beehexa's open-source work](https://www.beehexa.com/resources/open-source/magento2-webhook/).
 
