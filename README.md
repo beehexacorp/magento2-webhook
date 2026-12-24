@@ -91,6 +91,13 @@ JSON request body keyed with the token. Recompute it on your receiver to check t
 
 Part of [Beehexa's open-source work](https://www.beehexa.com/resources/open-source/magento2-webhook/).
 
+## About Beehexa
+
+[Beehexa](https://www.beehexa.com/) builds HexaSync, an integration platform that keeps
+e-commerce stores in sync with ERP, CRM, POS and accounting systems.
+
+**[Company profile](https://www.beehexa.com/resources/slides/company-profile/)** · [Website](https://www.beehexa.com/) · support@beehexa.com
+
 ## License
 
 [MIT](LICENSE)
